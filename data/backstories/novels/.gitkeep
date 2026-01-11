@@ -1,0 +1,16 @@
+# Novels Directory
+
+Place your novel .txt files here.
+
+## Expected Format
+
+- Plain text files with .txt extension
+- UTF-8 encoding
+- Chapters marked with "Chapter X" (optional, aids chunking)
+
+## Example Files
+
+For testing, you can copy novels from the dataset folder:
+```bash
+cp ../dataset/Books/*.txt data/novels/
+```

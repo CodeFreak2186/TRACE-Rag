@@ -1,0 +1,23 @@
+# Backstories Directory
+
+Place backstory files here.
+
+## Supported Formats
+
+1. **JSON file** (backstories.json):
+   ```json
+   {
+       "story_000": "backstory text...",
+       "story_001": "backstory text..."
+   }
+   ```
+
+2. **CSV file** (backstories.csv):
+   ```csv
+   story_id,backstory
+   story_000,"backstory text..."
+   ```
+
+3. **Individual .txt files**:
+   - story_000.txt
+   - story_001.txt

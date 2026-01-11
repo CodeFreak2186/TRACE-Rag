@@ -1,0 +1,37 @@
+{
+    "pipeline": {
+        "chunking": {
+            "target_words": 750,
+            "min_words": 400,
+            "max_words": 1000,
+            "overlap_words": 50,
+            "strategy": "semantic"
+        },
+        "retrieval": {
+            "top_k": 10,
+            "min_similarity": 0.3
+        },
+        "scoring": {
+            "threshold": 0.3,
+            "critical_override": true,
+            "min_confidence": 0.5
+        }
+    },
+    "models": {
+        "embedding": {
+            "model_name": "sentence-transformers/all-MiniLM-L6-v2",
+            "cache_enabled": true
+        },
+        "llm": {
+            "backend": "auto",
+            "temperature": 0.3,
+            "max_tokens": 2000
+        }
+    },
+    "paths": {
+        "novels_dir": "data/novels",
+        "backstories_dir": "data/backstories",
+        "output_dir": "outputs",
+        "cache_dir": "cache"
+    }
+}

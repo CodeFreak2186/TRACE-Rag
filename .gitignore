@@ -1,0 +1,79 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual Environment
+.venv/
+venv/
+ENV/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# Cache
+cache/
+*.cache
+.cache/
+
+# Model artifacts (optional - uncomment if models are too large)
+# models/__pycache__/
+# pathway_pipeline/__pycache__/
+# reasoning/__pycache__/
+
+# Logs
+*.log
+logs/
+
+# Data (keep structure, ignore large files)
+# Uncomment if you don't want to push data files
+# data/novels/*.txt
+# data/backstories/*.csv
+
+# Outputs (generated files)
+outputs/*.csv
+outputs/*.json
+outputs/*.log
+
+# Backup files
+*.backup
+*.bak
+*.old
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Secrets
+.env
+*.key
+*.pem
+config_local.json
+
+# Large binary files
+*.pkl
+*.h5
+*.pt
+*.bin
+*.safetensors
+
+# Temporary files
+tmp/
+temp/
+*.tmp
